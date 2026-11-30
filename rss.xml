@@ -1,744 +1,447 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>KKUE PARK&apos;S BLOG</title>
-    <description>KKUE PARK&apos;S BLOG</description>
+    <title>KKUE PARK&#39;S BLOG</title>
+    <description>KKUE PARK&#39;S BLOG</description>
     <link>https://kkueblog.github.io/</link>
     <atom:link href="https://kkueblog.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Mon, 30 Nov 2026 22:24:08 +0900</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 22:24:08 +0900</lastBuildDate>
-    <generator>Jekyll v4.4.1</generator>
-    
-      <item>
-        <title>건강검진</title>
-        <description>&lt;p&gt;오늘 하루 연차를 내서 건강검진을 받았다. 직장인 건강검진은 2년 주기인데 매번 미루다가 연말에 예약을 하려고 하면 고를 수 있는 날짜가 많지 않다. 그래서 최근에는 연초에 미리 검진을 받아왔는데 이번에는 은퇴와 은퇴번복 재취업 등이 겹치면서 결국 또 막차를 타게 됐다.&lt;/p&gt;
-
+    <pubDate>Mon, 30 Nov 2026 21:50:00 +0900</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:50:00 +0900</lastBuildDate>
+    <generator>kkuegen</generator>
+    <item>
+      <title>건강검진</title>
+      <description>&lt;p&gt;오늘 하루 연차를 내서 건강검진을 받았다. 직장인 건강검진은 2년 주기인데 매번 미루다가 연말에 예약을 하려고 하면 고를 수 있는 날짜가 많지 않다. 그래서 최근에는 연초에 미리 검진을 받아왔는데 이번에는 은퇴와 은퇴번복 재취업 등이 겹치면서 결국 또 막차를 타게 됐다.&lt;/p&gt;
 &lt;p&gt;이번에는 대장내시경이 포함되어 있어서 절차가 복잡했다. 한 3-4년 만에 해보는 것 같은데 이짓은 정말 할 짓이 못된다. 하루 전날 그 역겨운 용액을 꾸역꾸역 마시고 화장실을 들락거리다가 겨우 잠들면 새벽에 일어나서 그 짓을 한 번 더 해야 한다. 비몽사몽간에 일어나서 지하철을 타고 검진센터로 가는데 뱃속이 계속 꾸륵거려서 불안했다.&lt;/p&gt;
-
 &lt;p&gt;검진센터는 생각보다 붐비지 않았다. 서울에 살 때는 연말에 건강검진센터에 가보면 돗떼기 시장을 경험하게 된다. 특히 내시경 같은 경우는 대기가 많아서 새벽에 시작해도 점심시간을 훨씬 넘겨서 끝나게 된다. 그런데 인천으로 와서 처음 받는 검진인데 서울과는 달리 쾌적했다. 한산하다고 느낄 정도였다.&lt;/p&gt;
-
 &lt;p&gt;위, 대장 내시경은 검진이 끝나자 마자 의사가 소견을 말해준다. 위염과 역류성 식도염이 좀 있으니 조심하라는 예상된 결과였다. 혈압이 조금 높았고 다른 검사결과늘 조금 있다가 메일로 전송될 것이다. 건강검진을 받을 때마다 이짓을 언제까지 할 것인가 하는 회의가 든다.&lt;/p&gt;
-
 </description>
-        <pubDate>Mon, 30 Nov 2026 21:50:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202611302150</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202611302150</guid>
-        
-        <category>건강검진</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>이사</title>
-        <description>&lt;p&gt;작년 나는 이사를 했다. 서울에서 인천까지 왔다. 부모님 댁도 이사를 했다. 근처로 옮기셨다. 나는 직장 때문에 이사를 했고 부모님은 재개발 때문에 이사를 했다. 거주를 옮기는 일은 큰 일인데 그 큰 일을 두 번이나 했다. 이사갈 집을 찾고 이삿짐을 정리하면서 한 해가 다 갔다.&lt;/p&gt;
-
+      <pubDate>Mon, 30 Nov 2026 21:50:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202611302150</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202611302150</guid>
+      <category>건강검진</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>이사</title>
+      <description>&lt;p&gt;작년 나는 이사를 했다. 서울에서 인천까지 왔다. 부모님 댁도 이사를 했다. 근처로 옮기셨다. 나는 직장 때문에 이사를 했고 부모님은 재개발 때문에 이사를 했다. 거주를 옮기는 일은 큰 일인데 그 큰 일을 두 번이나 했다. 이사갈 집을 찾고 이삿짐을 정리하면서 한 해가 다 갔다.&lt;/p&gt;
 &lt;p&gt;나이가 들면 더 이상 집합건물에서 살지 않겠다고 다짐했지만 이번에도 실패했고 오히려 이전 집보다 더 많은 사람들이 사는 오피스텔로 들어오게 됐다. 사람들에게 방해받지 않고 조용히 살고 싶다는 꿈은 잠시 또 접어두어야겠다.&lt;/p&gt;
-
 &lt;p&gt;부모님은 거의 30년 넘게 한 집에서 사셨다. 두 개 동짜리 작은 아파트를 분양받아서 지금껏 사셨으니 오랜 세월이다. 할머니가 계실 때는 여동생 둘까지 합쳐 여섯 식구가 방 세개를 나누어 썼다. 내 유년의 기억이 모두 그 집에 있는데 이제 새 아파트를 짓기위해 허물어졌다.&lt;/p&gt;
-
 &lt;p&gt;내년 9월이면 전세 계약 만료다. 다음 번 이사는 어떻게 할지 아직 정하지 못했다. 계약 갱신 청구권이 있으니 서둘 필요는 없다. 실리를 취하든 내가 원하는 주거형태를 갖든 어째든 준비를 해야겠다.&lt;/p&gt;
-
 </description>
-        <pubDate>Sat, 28 Nov 2026 17:00:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202611281700</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202611281700</guid>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>늙크크의 혼술바</title>
-        <description>&lt;p&gt;아재들이 국밥집에서 소주 마시는 것을 늘 못마땅하게 봤던 내가 김치찌개 시켜 놓고 술마시고 있다. 크래프트 맥주를 좋아하지만 스몰비어 혹은 펍이 멸종 직전이고 소위 바라고 불리는 곳은 클래식한 바가 이미 아니다. LP 바라도 가고 싶은데 우리동네 LP 바에는 마실만한 맥주가 없다. 할수없이 김치찌개를 파는 대중식당에서 1인분을 구걸하고 히야시 잘된 국맥을 주문해서 반주한다.&lt;/p&gt;
-
+      <pubDate>Sat, 28 Nov 2026 17:00:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202611281700</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202611281700</guid>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>늙크크의 혼술바</title>
+      <description>&lt;p&gt;아재들이 국밥집에서 소주 마시는 것을 늘 못마땅하게 봤던 내가 김치찌개 시켜 놓고 술마시고 있다. 크래프트 맥주를 좋아하지만 스몰비어 혹은 펍이 멸종 직전이고 소위 바라고 불리는 곳은 클래식한 바가 이미 아니다. LP 바라도 가고 싶은데 우리동네 LP 바에는 마실만한 맥주가 없다. 할수없이 김치찌개를 파는 대중식당에서 1인분을 구걸하고 히야시 잘된 국맥을 주문해서 반주한다.&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/kimchi-beer.jpeg&quot; alt=&quot;김찌&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;김찌찌개에 라면사리, 2026.8&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 30 Aug 2026 19:40:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202608301940</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202608301940</guid>
-        
-        <category>혼술</category>
-        
-        <category>늙크크</category>
-        
-        
-        <category>낡은서랍</category>
-        
-      </item>
-    
-      <item>
-        <title>신비의 끝</title>
-        <description>&lt;p&gt;오래 전 소설가 김영하가 게스트로 출연한 팟캐스트를 들은 적이 있다. 그의 소설 ‘너의 목소리가 들려’ 를 주제로 그의 여러 작품들과 창작에 관한 생각들을 꽤 오랜 시간에 걸쳐 이야기 하는 형식이었는데 재밌게 들었던 기억이 있다. 새로운 것이 아니면 세상에 굳이 내놓을 이유가 없다는 그의 말이 특히 인상 깊었다. 주제가 되는 소설에서 주인공은 ‘제이’ 라는 소년인데 탄생부터 예사롭지 않았다. 또래들의 정신적 지주가 되고 마침내는 한 종교적인 집단의 우두머리가 되는 과정은 마치 예수의 삶을 모티브로 한 것 같은 생각이 든다. 내가 지금까지 이 에피소드를 잊지 않고 있었던 것은 ‘신비’라는 단어 때문인 것 같다. 제이와 그의 또래 집단이 마치 종교적인 형태로 묘사가 되는데 김영하는 ‘어린 시절에는 누구나 쉽게 신비에 빠진다, 그런 시절을 겪는다’ 는 말로 설정의 배경에 대해서 얘기했던 것 같다.&lt;/p&gt;
-
+      <pubDate>Sun, 30 Aug 2026 19:40:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202608301940</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202608301940</guid>
+      <category>혼술</category>
+      <category>늙크크</category>
+      <category>낡은서랍</category>
+    </item>
+    <item>
+      <title>신비의 끝</title>
+      <description>&lt;p&gt;오래 전 소설가 김영하가 게스트로 출연한 팟캐스트를 들은 적이 있다. 그의 소설 ‘너의 목소리가 들려’ 를 주제로 그의 여러 작품들과 창작에 관한 생각들을 꽤 오랜 시간에 걸쳐 이야기 하는 형식이었는데 재밌게 들었던 기억이 있다. 새로운 것이 아니면 세상에 굳이 내놓을 이유가 없다는 그의 말이 특히 인상 깊었다. 주제가 되는 소설에서 주인공은 ‘제이’ 라는 소년인데 탄생부터 예사롭지 않았다. 또래들의 정신적 지주가 되고 마침내는 한 종교적인 집단의 우두머리가 되는 과정은 마치 예수의 삶을 모티브로 한 것 같은 생각이 든다. 내가 지금까지 이 에피소드를 잊지 않고 있었던 것은 ‘신비’라는 단어 때문인 것 같다. 제이와 그의 또래 집단이 마치 종교적인 형태로 묘사가 되는데 김영하는 ‘어린 시절에는 누구나 쉽게 신비에 빠진다, 그런 시절을 겪는다’ 는 말로 설정의 배경에 대해서 얘기했던 것 같다.&lt;/p&gt;
 &lt;p&gt;내게도 그런 시기가 있었다. 꽤 길었다. 육체를 초월하는 ‘신비’를 쫒아 이런저런 사람들을 만나고 수련을 하고 공부도 했다. 종교에 깊게 빠져 경전을 끼고 살기도 했다. 이제는 그런 것에 관심을 두지 않는다. 왜 이런 이야기를 하는가 하면 며칠 전 나는 그 신비의 마지막 흔적이랄 수 있는 친구와 절연했기 때문이다. 그와는 일년에 한두번 문자나 주고 받을 정도로 이미 소원해져 있었다. 이번에도 예의 그 ‘문자 대화’ 를 이어가다 어떤 선을 넘는 그의 대답에 내가 붙들고 인연이라는 것이 그 ‘신비’에 대한 집착이었다는 각성과 함께 이제는 끝내도 되겠다는 결심이 섰다. 조용한 절연은 잔인한 짓이라고 생각해왔는데 어쩌면 그것이 호의일 수 있다는 생각이 든다.&lt;/p&gt;
-
 &lt;p&gt;한동안 쓸쓸하겠지.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/GSA2009.JPG&quot; alt=&quot;개심사&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;개심사, 2009.5&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 24 Aug 2026 23:40:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202608242340</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202608242340</guid>
-        
-        <category>절연</category>
-        
-        <category>신비</category>
-        
-        
-        <category>낡은서랍</category>
-        
-      </item>
-    
-      <item>
-        <title>부활의 리더 김태원</title>
-        <description>&lt;p&gt;그룹사운드 부활의 리더 김태원이라는 사람이 언제부터인가 궁금해졌다. 어린 시절 그의 음악을 열심히 들었던 것도 아닌데 왜 그랬을까. 나는 신해철의 음악은 열심히 들었다. 그가 어이없는 의료사고로 세상을 떠났을 때 장례식에 갔다. 연예인의 장례식에 가는 일은 그 이전에도 없었고 앞으로도 없을 것 같다. 세상의 모든 시름을 짊어지고 살던 그 때 신해철의 음악이 없었다면 내 삶은 몹시 참혹했을 것이다. 그 이후 김태원이라는 사람을 미디어에서 가끔 보게 됐다. 그들의 인연은 널리 알려진 얘기니까 생략하기로 하자. 아웃사이더, 언더그라운드 기타리스트 김태원이 공중파의 예능에 나오는 것이 못마땅했지만 신해철이라는 사람과 깊이 교류했던 사람이니까 뭔가 있겠지 하는 생각으로 그를 지켜본 것 같다.&lt;/p&gt;
-
+      <pubDate>Mon, 24 Aug 2026 23:40:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202608242340</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202608242340</guid>
+      <category>절연</category>
+      <category>신비</category>
+      <category>낡은서랍</category>
+    </item>
+    <item>
+      <title>부활의 리더 김태원</title>
+      <description>&lt;p&gt;그룹사운드 부활의 리더 김태원이라는 사람이 언제부터인가 궁금해졌다. 어린 시절 그의 음악을 열심히 들었던 것도 아닌데 왜 그랬을까. 나는 신해철의 음악은 열심히 들었다. 그가 어이없는 의료사고로 세상을 떠났을 때 장례식에 갔다. 연예인의 장례식에 가는 일은 그 이전에도 없었고 앞으로도 없을 것 같다. 세상의 모든 시름을 짊어지고 살던 그 때 신해철의 음악이 없었다면 내 삶은 몹시 참혹했을 것이다. 그 이후 김태원이라는 사람을 미디어에서 가끔 보게 됐다. 그들의 인연은 널리 알려진 얘기니까 생략하기로 하자. 아웃사이더, 언더그라운드 기타리스트 김태원이 공중파의 예능에 나오는 것이 못마땅했지만 신해철이라는 사람과 깊이 교류했던 사람이니까 뭔가 있겠지 하는 생각으로 그를 지켜본 것 같다.&lt;/p&gt;
 &lt;p&gt;내가 특히 눈 여겨 봤던 것은 그의 예술에 태도와 어쩌다 말하는 창작의 비밀 그리고 ‘고독’이었다. 그는 예술에 관해서는 타협할 수 없는 분명한 지향을 가지고 있는 것 같았다. 순수 예술에 대한 그의 태도는 비약일지도 모르지만 미시마 유키오의 소설 금각사를 떠올리게 된다. 많은 청춘이 그렇겠지만 나도 어릴 때 순수와 신비를 깊게 쫒았던 적이 있다. 그래서 여전히 그런 가치를 쫒는 사람들을 동경한다. 그의 예술에 대한 꾸준하면서도 집요한 집착이 나는 부러웠던 것 같다. 태도와 더불어 그가 어쩌다 말하는 창작의 비밀, 비밀이라고 하기에는 너무 단순하지만 예술가도 아니면서 늘 예술의 언저리에서 그들을 동경하는 입장에서보면 엄청난 단서를 그는 이런저런 인터뷰에서 얘기했는데 나는 그것에서 많은 것을 얻었다.&lt;/p&gt;
-
 &lt;p&gt;그가 말하는 ‘고독’은 정확히 내가 철이 들면서부터 앓고 있는 ‘고독’과 너무 비슷해서 나는 오히려 안심하게 됐다. 존재는 외롭고 고독한 것이지만 이제는 그것에 대해서 같이 이야기 할 사람은 별로 없고 그래서 음악이나 소설 같은 예술에서 그 허전함을 채우는 것 같은데 같은  시대를 살아가는 예술가의 입에서 누구나 그렇게 아픈 것이라는 실토를 들었을 때 나는 깊은 위안을 받았다.&lt;/p&gt;
-
 &lt;p&gt;춘래불사춘의 지금, 그때는 잘 듣지 않았던 부활의 노래들을 하나씩 꺼내서 들어봐야겠다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/jeju_jayu_20180320.jpg&quot; alt=&quot;자유 게스트 하우스&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;혼자갔던 제주 여행. 비가 왔고 추웠다. 자유 게스트하우스, 2018.3&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 05 Apr 2026 22:10:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202604052210</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202604052210</guid>
-        
-        <category>신해철</category>
-        
-        
-        <category>낡은서랍</category>
-        
-      </item>
-    
-      <item>
-        <title>혼자라는 것</title>
-        <description>&lt;p&gt;나이 들수록 친구가 필요 없다는 글이 많이 보인다. 술을 마시면 버릇처럼 연락처에 있는 이들에게 문자 보내는 것이 버릇이었다. 외로워서 그랬다. 지금은 하지 않는다. 참다 보니 그렇게 할 수 있게 됐다. 삶은 각자의 몫이고 삶의 무게는 혼자 감당해야 하는 것이라 우리는 치열하게 삶의 ‘곰방’ 을 지다가 우연히 만나면 아무 일 없는 듯이 술 한잔 하는 것이 인생이라고 그렇게 생각했다. 철이 들었다고 생각했다.&lt;/p&gt;
-
+      <pubDate>Sun, 05 Apr 2026 22:10:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202604052210</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202604052210</guid>
+      <category>신해철</category>
+      <category>낡은서랍</category>
+    </item>
+    <item>
+      <title>혼자라는 것</title>
+      <description>&lt;p&gt;나이 들수록 친구가 필요 없다는 글이 많이 보인다. 술을 마시면 버릇처럼 연락처에 있는 이들에게 문자 보내는 것이 버릇이었다. 외로워서 그랬다. 지금은 하지 않는다. 참다 보니 그렇게 할 수 있게 됐다. 삶은 각자의 몫이고 삶의 무게는 혼자 감당해야 하는 것이라 우리는 치열하게 삶의 ‘곰방’ 을 지다가 우연히 만나면 아무 일 없는 듯이 술 한잔 하는 것이 인생이라고 그렇게 생각했다. 철이 들었다고 생각했다.&lt;/p&gt;
 &lt;p&gt;오늘 또 술을 마시다가 생각한다. 찰나의 인생에서 그렇게 사는 것이 정말 쿨한 것일까. 억겁의 세월 속에서 명멸하는 하찮은 인간이 인연이라는 불가사의한 확률 앞에서 짐짓 ‘혼자여야 한다’ 고 선언하는 것은 쿨해 보일 지는 모르겠으나 낭만적이지는 않다.&lt;/p&gt;
-
 &lt;p&gt;다시 나는 문자 보내는 사람이 되기로 했다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/magnolia-polar-2010.jpg&quot; alt=&quot;목련, 북극성&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;목련과 북극성, 홍천 수타사, 2010.4&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sat, 21 Mar 2026 22:30:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202603212230</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202603212230</guid>
-        
-        <category>우울증</category>
-        
-        <category>목련</category>
-        
-        
-        <category>낡은서랍</category>
-        
-      </item>
-    
-      <item>
-        <title>The Saddest Thing</title>
-        <description>&lt;p&gt;1998년 IMF를 피해 도피성으로 대학원에 진학했다. 2000년 졸업을 하자마자 다행히 취업을 했다. 첫 월급을 타서 장만한 것은 캠핑 장비였다. 남대문에 가서 침낭과 텐트, 코펠, 가스랜턴, 배낭 등을 샀다. 공돌이로서 용산 나진상가를 드나들며 용팔이 형님들에게 당했던 것과 비슷하게 남대문에서도 당했다.&lt;/p&gt;
-
+      <pubDate>Sat, 21 Mar 2026 22:30:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202603212230</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202603212230</guid>
+      <category>우울증</category>
+      <category>목련</category>
+      <category>낡은서랍</category>
+    </item>
+    <item>
+      <title>The Saddest Thing</title>
+      <description>&lt;p&gt;1998년 IMF를 피해 도피성으로 대학원에 진학했다. 2000년 졸업을 하자마자 다행히 취업을 했다. 첫 월급을 타서 장만한 것은 캠핑 장비였다. 남대문에 가서 침낭과 텐트, 코펠, 가스랜턴, 배낭 등을 샀다. 공돌이로서 용산 나진상가를 드나들며 용팔이 형님들에게 당했던 것과 비슷하게 남대문에서도 당했다.&lt;/p&gt;
 &lt;p&gt;등산이나 캠핑에 대해서 아무 것도 모르는 주제에 단독 동계 캠핑을 로망했던 나는 그들의 쉬운 먹이감이었을 것이다. 몇군데 용품점을 돌아보다가 포스가 있어 보이는 주인장이 손짓하는 가게로 들어갔다. 텐트를 보여 달라고 했더니 그늘막 텐트 같이 약해 빠진 제품을 보여주길래 눈을 부릅뜨고 나는 ‘눈 속에서’ 캠핑을 할 것이라고 하자 포스 있어 보이는 히말라야 세르파 풍의 긴 머리를 휘날리던 사장님은 눈을 반짝이며 ‘이것이 바로 정상 공격용 텐트’ 라면서 꽤 그럴싸해 보이는 텐트를 내왔다.&lt;/p&gt;
-
 &lt;p&gt;얼떨결에 좀 비싼 값에 구매했는데 세월이 지나고 보니 당연히 정상 공격용 따위는 아니었다. 다만 성능과 내구성은 꽤 좋아서 실제 동계 캠핑에서 여러 번 잘 썼고 20년이 지난 지금도 가끔 사용하고 있다.&lt;/p&gt;
-
 &lt;p&gt;어쨌든 동계 캠핑 장비를 들고 처음 ‘공격’ 하러 간 곳이 속리산이었다. 45L 배낭에 텐트, 침낭, 코펠, 술과 안주 따위를 챙겨서 고속버스를 탔다. 장비는 동계용이긴 했지만 계절은 늦가을이었던 것으로 기억한다. 그때나 지금이나 체력이 약했지만 어렸으니까 45L 배낭을 매고 문장대까지 올라갔다가 내려왔다. 그리고 야영을 하기 위해서 캠핑장에 텐트를 설치했다. 처음 해보는 것이라 헤맸지만 어찌어찌 설치를 했고 코펠에 물을 끓여서 청주를 중탕해서 데웠고 뭔가 안주를 만들었던 것 같다.&lt;/p&gt;
-
 &lt;p&gt;부탄 가스등에 의지해서 술을 마시는데 적막하니 참 좋았다. 그래도 뭔가 허전해서 라디오를 켜고 주파수를 맞추는데 아마도 김광한씨가 진행하는 프로그램이었던 것 같다. 시청자와 전화 연결이 있었는데 그 분은 사연이 있어 밖에 나가질 못하고 집안에서만 생활한다고 했다. 그날도 그런 자신의 처지가 슬퍼서 음악을 신청하게 되었다고 하는데 그 곡이 Melanie Safka의 The Saddest Thing 이었다.&lt;/p&gt;
-
 &lt;p&gt;DJ가 음악도 너무 슬픈 곡을 신청한다며 다음에는 좀 밝은 곡을 신청해보라며 위로하는데 그분도 그러겠다고 했다. 그날의 달과 풀벌레 소리와 멜라니 사프카의 노래가 가끔 떠오른다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/jungsun2008.jpg&quot; alt=&quot;모닥불&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;OISOO 모임 가을 소풍, 정선, 2008.10.12&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Thu, 19 Feb 2026 22:17:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202602192217</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202602192217</guid>
-        
-        <category>정선</category>
-        
-        <category>속리산</category>
-        
-        <category>라디오</category>
-        
-        
-        <category>낡은서랍</category>
-        
-      </item>
-    
-      <item>
-        <title>허리디스크</title>
-        <description>&lt;p&gt;2021년에 허리 디스크가 발병했다. 2-3번 디스크가 파열됐다. 한 달 정도는 침대에서 거의 움직이지 못할 정도로 심각했다. 고통도 극심했지만 사람 구실을 하지 못할 수도 있다는 공포가 더 심했다. 세월이 흘러서 일생 생활에 무리가 없는 수준까지 회복되었지만 후유증은 여전히 남아있다. 달리기 같은 운동은 하지 못하고 무리하면 무릎 주변으로 방사통이 있다. 병원에 가도 환자 취급을 받지 못하고 운동으로 극복해보려고 했지만 번번이 실패했다. 길을 잃은 느낌이다.&lt;/p&gt;
-
+      <pubDate>Thu, 19 Feb 2026 22:17:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202602192217</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202602192217</guid>
+      <category>정선</category>
+      <category>속리산</category>
+      <category>라디오</category>
+      <category>낡은서랍</category>
+    </item>
+    <item>
+      <title>허리디스크</title>
+      <description>&lt;p&gt;2021년에 허리 디스크가 발병했다. 2-3번 디스크가 파열됐다. 한 달 정도는 침대에서 거의 움직이지 못할 정도로 심각했다. 고통도 극심했지만 사람 구실을 하지 못할 수도 있다는 공포가 더 심했다. 세월이 흘러서 일생 생활에 무리가 없는 수준까지 회복되었지만 후유증은 여전히 남아있다. 달리기 같은 운동은 하지 못하고 무리하면 무릎 주변으로 방사통이 있다. 병원에 가도 환자 취급을 받지 못하고 운동으로 극복해보려고 했지만 번번이 실패했다. 길을 잃은 느낌이다.&lt;/p&gt;
 &lt;p&gt;지루한 허리 디스크 재활기는 나중에 써보기로 하자. 설 연휴 며칠 전 주말이었다. 명절이면 이상하게 쓸쓸한 느낌이 들어 여기저기 전화하는 것이 내 습성인데 이번에는 잘 참았다. 술을 한 잔 하려고 마트에 가서 장을 봐왔다. 캐나다산 항정살, 조금 비싼 곡주 ‘화랑’, 청상추를 샀다. 고기를 구워서 상추에 싸 먹는 것을 좋아한다. 고기를 굽는데 외국산이라 그런지 냄새가 좀 났다. 국산으로 살 걸 후회하면서 후추를 잔뜩 뿌렸다. 상추에 편마늘을 놓고 고기를 얹고 쌈장을 올려서 한 입 가득 씹으니 먹을 만 했다. 오랜만에 마시는 술 ‘화랑’ 과도 잘 어울렸다. 그렇게 쌈을 몇 개 먹다가 냉장고에서 무언가를 꺼내려고 의자에서 일어서는데 담이 걸릴 때처럼 헉 하고 뭔가 잘못된 느낌이 허리 쪽에서 강하게 왔다.&lt;/p&gt;
-
 &lt;p&gt;일단 의자에 앉아 안정하고 고기를 마저 먹었다. 원래는 1차로 고기를 먹고 소파에 앉아서 넷플릭스라도 보면서 맥주를 마셔려던 것이 계획이었는데 설거지도 간신히 했다. 아무래도 크게 잘못된 것 같아서 이를 닦고 침대에 누웠다. 길었던 허리 디스크 재활의 악몽이 떠올랐다. 걱정으로 밤새 잠을 자지 못했다. 화장실 가려고 일어서는 것도 어려웠다. 새벽 4시 경에 우선 집에 있던 이부프로펜을 한 알 먹었다. 병원에 가려면 통증이라도 줄여야 할 것 같았다. 5시가 넘에서 혼자는 무리일 것 같아서 동생네 부부에게 도움을 청했다. 마침 근처에 연 병원이 있어 등산 스틱에 의지해서 차를 타고 치료를 받으러 갔다. 다행이 어제 보다는 움직일 만 했다.&lt;/p&gt;
-
 &lt;p&gt;병원에서 스테로이드 주사를 맞았다. 이전에도 몇 번 맞아봐서 익숙했지만 맞을 때마다 무섭다. 긴 바늘을 척추 신경 근처 병변 가까이 까지 찌르고 마취제와 스테로이드 약물을 주입하는 것이다. 이번에는 디스크 소견이 아니라 요추 염좌로 진단 받았고 4군데 정도 주사를 했는데 조금 찌릿했을 뿐 아프지는 않았다. 주사를 맞고 집에 왔는데 어제 보다는 훨씬 나았고 이틀 정도 지난 지금은 통증은 거의 없고 기존에 있던 무릎 주면 방사통만 여전히 남아있다.&lt;/p&gt;
-
 &lt;p&gt;덕분에 설에 집에 가지 못했다. 허리디스크 치료로 유명한 교수가 했던 말이 기억난다. 추간판 탈출증이 생명에 심각한 위협에 되지 않기 때문에 연구가 활발하지 않았다. 최근 삶의 질에 관심이 높아지고 수명이 늘어나면서 퇴행성 질환에 대한 연구도 활발해져서 이 병에 대한 연구가 많이 되고 있다. 통증은 탈출 된 수액에 신경에 닿을 때 발생하는 염증 때문이며 염증을 잘 관리하면서 탈출된 디스크가 아물도록 해주면 자연스럽게 낳는 다는 것이다. 요즘 병원에서도 탈출된 디스크를 무조건 제거하지 않고 신경 차단 주사 등 비수술적 처치를 한 후에도 차도가 없을 경우 수술을 하는 것이 원칙이다. 다만 그 과정이 몹시 괴롭다. 이 통증은 겪어본 사람만 안다. 육체적 고통과 더불어 신체 능력의 상실이라는 공포 때문에 우울증을 겪는 사람도 많다.&lt;/p&gt;
-
 &lt;p&gt;이번에는 다행이 단순 요추염좌 정도인 것 같다. 한 달 정도 집안 구조를 변경하면서 무리를 했던 것이 원인이 아닐까 싶다. 그동안 오랜 허리디스크 재활에서 길을 잃고 자포자기한 심정이었는데 이번 일을 계기로 다시 방향을 모색해봐야겠다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/narae201117.jpg&quot; alt=&quot;MRI 사진&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;최초 진단시 촬영했던 MRI 사진, 2020.11.17&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Tue, 17 Feb 2026 11:21:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202602171121</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202602171121</guid>
-        
-        <category>허리디스크</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>번아웃</title>
-        <description>&lt;p&gt;오랫동안 무기력에 빠져 살았다. 이렇게 살아서는 안되겠다는 생각으로 쉬운 일부터 하나 둘씩 하다 보니 서서히 그 늪에서 빠져나오고 있는 것 같다. 오랜 취미였던 사진을 포기하면서 방치했던 필름 카메라 관련 물품들을 정리해서 팔았고 맥주 양조를 다시 해보려고 필요 없는 물건들은 정리하고 좀 더 편하게 만들 수 있도록 준비하고 있다.&lt;/p&gt;
-
+      <pubDate>Tue, 17 Feb 2026 11:21:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202602171121</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202602171121</guid>
+      <category>허리디스크</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>번아웃</title>
+      <description>&lt;p&gt;오랫동안 무기력에 빠져 살았다. 이렇게 살아서는 안되겠다는 생각으로 쉬운 일부터 하나 둘씩 하다 보니 서서히 그 늪에서 빠져나오고 있는 것 같다. 오랜 취미였던 사진을 포기하면서 방치했던 필름 카메라 관련 물품들을 정리해서 팔았고 맥주 양조를 다시 해보려고 필요 없는 물건들은 정리하고 좀 더 편하게 만들 수 있도록 준비하고 있다.&lt;/p&gt;
 &lt;p&gt;어떻게 무기력에서 빠져나왔는지는 잘 모르겠다. 무기력이 우울증의 한 증상이라고 치면 우울이라는 것도 거기에 빠져있을 때는 잘 모르듯이 무기력도 그 시작과 끝을 잘 모르는 것이 이상하지는 않다. 어쨌든 지긋지긋한 무기력에서 빠져나온 것에 고무되어 있던 요즘 갑자의 익숙한 그 느낌이 찾아왔다. 맥주 양조를 위해서 업소용 싱크대 구매했고 그것을 베란다에 설치하려고 궁리하던 중에 이 모든 일이 너무 벅차다는 느낌을 받은 것이다.&lt;/p&gt;
-
 &lt;p&gt;내가 가장 못견디는 것이 ‘무엇인가 정리되어 있지 않다는 느낌’ 인데 그것이 또 폭발한 것이다. 싱크대를 설치하려면 베란다를 정리해야 한다. 베란다를 정리하려고 보니 낚시 용품, 공구 등 온갖 잡동사니를 정리해야 한다. 그것을 정리하려면 수납공간이 부족하다. 필요 없는 물건들 너무 많이 가지고 있다. 생각이 이런 흐름을 타면서 아무 것도 시작하지 못하고 절망에 빠지게 되는 것이 내 무기력의 패턴이었다.&lt;/p&gt;
-
 &lt;p&gt;방법은 할 수 있는 작은 일부터 해 나가는 것이다. 그러면 걱정했던 것보다 훨씬 수월하게 일이 진행된다. 물론 생각보다 일이 안 풀리는 경우도 있지만 대체로 최악의 상황은 일어나지 않고 의외의 방식으로 일이 풀리는 경우가 많다. 머리 속에서 굴려보는 일은 될 수록 짧게 하고 몸을 움직이면서 임기응변 하는 것이 중요하다는 것을 경험을 통해서 알게 됐다.&lt;/p&gt;
-
 &lt;p&gt;잘 해나가고 있다고 생각했는데 최근에 에너지를 너무 많이 당겨서 써버린 것 같다. 일종의 번아웃이 온 것 같은데 템포를 조절해야 할 것 같다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/hongje2008.jpg&quot; alt=&quot;눈 내리던 역촌동&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;눈 내리던 역촌동, 2008.12&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 08 Feb 2026 20:11:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202602082011</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202602082011</guid>
-        
-        <category>우울증</category>
-        
-        <category>무기력</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>커피</title>
-        <description>&lt;p&gt;하루에 커피를 두 세 잔은 마시는 것 같다. 장이 약해서 조금 진한 커피를 마시면 속이 불편하고 많이 마시면 밤에 잠을 못자는데도 끊기가 어렵다. 한 때 중국차에 빠져서 친구들과 차방에 앉아 20L 짜리 물통을 비울 만큼 마셔 댄 적도 있었는데 지금은 우롱차를 연하게 끓여서 물 대신 마시는 정도다. 커피의 강렬한 향과 맛 그리고 각성효과를 대체할 것은 별로 없는 것 같다.&lt;/p&gt;
-
+      <pubDate>Sun, 08 Feb 2026 20:11:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202602082011</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202602082011</guid>
+      <category>우울증</category>
+      <category>무기력</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>커피</title>
+      <description>&lt;p&gt;하루에 커피를 두 세 잔은 마시는 것 같다. 장이 약해서 조금 진한 커피를 마시면 속이 불편하고 많이 마시면 밤에 잠을 못자는데도 끊기가 어렵다. 한 때 중국차에 빠져서 친구들과 차방에 앉아 20L 짜리 물통을 비울 만큼 마셔 댄 적도 있었는데 지금은 우롱차를 연하게 끓여서 물 대신 마시는 정도다. 커피의 강렬한 향과 맛 그리고 각성효과를 대체할 것은 별로 없는 것 같다.&lt;/p&gt;
 &lt;p&gt;수 년 전에 커피를 끊어 본 적이 있다. 과민성 대장 증후군으로 오래 고생했는데 커피를 끊었더니 증상이 많이 호전됐다. 이후 유근피, 사카로 마이세스 보울라디 등을 복용하면서 거의 나았다. 그래서 커피를 많이 줄이긴 했다. 하루에 두 잔을 넘기지 않으려고 노력한다.&lt;/p&gt;
-
 &lt;p&gt;재택근무를 하면서 점심을 먹고 꼭 커피를 마신다. 점심을 만들어 먹고 설거지를 하고 바람도 쐴겸 커피를 사러 나간다. 동네에 적당한 가격에 맛이 좋은 커피를 파는 카페가 있어 그곳에서 산다. 카페라떼를 주로 마시는데 유당 불내증이 있음에도 불구하고 여기 카페라떼는 괜찮다.&lt;/p&gt;
-
 &lt;p&gt;어느날 매일 마시는 커피값이 좀 아깝다는 생각을 하게 됐다. 좀 더 맛있는 커피를 마시고 싶은 생각도 있었다. 그래서 커피를 만들어 먹으려고 이런 전런 궁리를 하다가 핸드드립으로 마시게 됐다.  에스프레소 보다는 드립 방식이 속이 더 편하고 수동방식이 내 라이프 스타일에도 맞는 것 같다.&lt;/p&gt;
-
 &lt;p&gt;드리퍼 등은 전에 쓰던 것이 있고 핸드밀이 필요했는데 알리익스프레스에서 가성비가 좋다는 제품을 샀다. 생각보다 만듬새가 좋아서 놀랐다. 몇 번의 시행착오 끝에 10g의 원두를 갈아 300ml의 물로 커피를 내려서 아침에 한 잔씩 마시고 있다. 전 직장 근처 자주 가던 카페에서 원두를 샀는데 이건 좀 별로다. 100g에 8,000원이었으니 한 잔에 800원. 커피값은 확실히 줄일 수 있겠다. 이제 서서히 취향도 생기겠지.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/handmill.jpg&quot; alt=&quot;알리에서 산 핸드밀&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;알리익스프레스에서 구입한 핸드밀&lt;/em&gt;&lt;/p&gt;
-
 </description>
-        <pubDate>Sun, 08 Feb 2026 00:57:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202602080057</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202602080057</guid>
-        
-        <category>커피</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>홈브루잉</title>
-        <description>&lt;p&gt;맥주를 다시 만들어 보려고 한다. 에일 맥주의 세계에 빠진 것이 거의 10년 전인 것 같다. 태평로에 있는 멕시코 음식점으로 기억하는데 타코와 함께 주문한 맥주가 ROGUE 사의 AAA (American Amber Ale) 였다. 카스, 테라 같은 라거 맥주만 마시다가 처음 마셔 본 에일 맥주의 맛은 신세계였다. 그 이후 에일 맥주에 완전히 매료되었다. 마침 그때 한 달 넘게 미국 뉴저지로 출장을 가게 됐는데 그곳에서 $10에 6 Pack 에일 맥주를 살 수 있다는 것을 알고 눈이 돌아가서 호텔 냉장고에 에일 맥주를 쟁여두고 마시다 귀국했더니 국산 맥주는 못 마시게 됐다. (지금은 국산 맥주도 잘 마신다). 이태원 경리단 길에 맥파이가 생겼고 얼마 후 더 부쓰가 문을 열었다. 자리가 좁아 맥주를 받아 골목에 서서 마시기도 했지만 특유의 느슨한 분위기가 좋았다. 토요일 낮에 낮술을 마시러 많이도 다녔다.&lt;/p&gt;
-
+      <pubDate>Sun, 08 Feb 2026 00:57:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202602080057</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202602080057</guid>
+      <category>커피</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>홈브루잉</title>
+      <description>&lt;p&gt;맥주를 다시 만들어 보려고 한다. 에일 맥주의 세계에 빠진 것이 거의 10년 전인 것 같다. 태평로에 있는 멕시코 음식점으로 기억하는데 타코와 함께 주문한 맥주가 ROGUE 사의 AAA (American Amber Ale) 였다. 카스, 테라 같은 라거 맥주만 마시다가 처음 마셔 본 에일 맥주의 맛은 신세계였다. 그 이후 에일 맥주에 완전히 매료되었다. 마침 그때 한 달 넘게 미국 뉴저지로 출장을 가게 됐는데 그곳에서 $10에 6 Pack 에일 맥주를 살 수 있다는 것을 알고 눈이 돌아가서 호텔 냉장고에 에일 맥주를 쟁여두고 마시다 귀국했더니 국산 맥주는 못 마시게 됐다. (지금은 국산 맥주도 잘 마신다). 이태원 경리단 길에 맥파이가 생겼고 얼마 후 더 부쓰가 문을 열었다. 자리가 좁아 맥주를 받아 골목에 서서 마시기도 했지만 특유의 느슨한 분위기가 좋았다. 토요일 낮에 낮술을 마시러 많이도 다녔다.&lt;/p&gt;
 &lt;p&gt;그 이후 서울에 크래프트 맥주 펍이 많이 생겼다. 기억을 더듬어 보면 사계, 파이루스, 크래프트 원, 리틀 엘리켓, 탭하우스 숲, 크래프트 발리, 누바, 레드코티지, 퐁당, 사우어 퐁당, 쿨쉽, 비어포스트 바 등을 오래 다녔고 비교적 최근에는 서울집시, 끽비어, 코끼리브루어리, 헤이웨이브 같은 곳에서 마셨다. 현재는 인천에서 지내는데 마땅한 펍이 없는 것이 아쉽다.&lt;/p&gt;
-
 &lt;p&gt;맥주를 좋아하다가 양조까지 하게 됐다. 공돌이 습성은 어찌할 수 없는지 맥주 양조 시스템을 설계 해서 여러 번의 수정, 보완을 거쳐서 겨우 완성했다. 양조 기록을 보니 27번 배치 ‘Black Widow’ - 포터인 것 같다 - 가 마지막이다. 당시 허리를 다쳐서 고생도 했고 직장 문제 등으로 맥주를 만들 상황이 아니었던 것 같다. 이제 주변 일도 어느 정도 정리됐고 재택근무로 시간의 여유도 생겼으니 다시 시작해보려고 한다.&lt;/p&gt;
-
 &lt;p&gt;양조 관련해서 그동안 정리해 둔 자료를 읽는데 기억이 가물가물해서 AI의 도움을 좀 받았는데 생각보다 똑똑해서 놀랐다. 내가 만든 시스템의 장점과 단점 그리고 보완 방법까지, 어느 정도 알고는 있었지만, 꽤 정확하게 알려 준다. 작업실에 딸린 화장실은 현재 사용하지 않고 있는데 양조 공간으로 쓰려고 한다. 1조 싱크대를 구매해서 작업대 겸해서 써야겠다. 기존에 쓰던 스텐 작업대는 정리했다. 발효조는 회사에서 아이디어를 얻었는데 증류수 통이 적당할 것 같다. 전용 발효조 보다 싸고 내가 쓰던 말통보다는 입구가 커서 세척도 용이해 보인다. 발효 냉장고는 기존에 쓰던 것을 쓰면 된다. 몰트나 홉 등의 재료는 한 배치 분량만 시험삼아 사봐야겠다. 서울 홈브루, 크래프트 브루어 등지에서 구매했었는데 확인해봐야겠다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/antitrend.jpg&quot; alt=&quot;살롱 용당리&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;음악이 좋았던 ‘안티 트렌드’ 술집 살롱 용당리, 2016.1&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 01 Feb 2026 23:36:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202602012336</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202602012336</guid>
-        
-        <category>맥주</category>
-        
-        <category>양조</category>
-        
-        
-        <category>낡은서랍</category>
-        
-        <category>양조</category>
-        
-      </item>
-    
-      <item>
-        <title>아파트</title>
-        <description>&lt;p&gt;서른 즈음에 독립했으니까 늦은 편이다. 요즘은 캥거루족이라고 해서 부모님 집에 얹혀 사는 일도 많지만 그때는 독립하는 것이 어른이 되는 첫걸음이었다. 그 이후 이사를 열 번 정도 다닌 것 같다. 내 집 마련에 미련이 없어서 전세로만 살았다. 이사는 가정사 중에서도 큰 일이다. 나처럼 별로 꼼꼼하지도 못하면서 완벽을 추구해야겠다는 생각만 앞선 이들한테는 더욱 그렇다. 계약 만료나 직장 변동 등으로 이사를 하게 되는데 대충 일 년 전부터 고통이 시작된다.&lt;/p&gt;
-
+      <pubDate>Sun, 01 Feb 2026 23:36:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202602012336</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202602012336</guid>
+      <category>맥주</category>
+      <category>양조</category>
+      <category>낡은서랍</category>
+      <category>양조</category>
+    </item>
+    <item>
+      <title>아파트</title>
+      <description>&lt;p&gt;서른 즈음에 독립했으니까 늦은 편이다. 요즘은 캥거루족이라고 해서 부모님 집에 얹혀 사는 일도 많지만 그때는 독립하는 것이 어른이 되는 첫걸음이었다. 그 이후 이사를 열 번 정도 다닌 것 같다. 내 집 마련에 미련이 없어서 전세로만 살았다. 이사는 가정사 중에서도 큰 일이다. 나처럼 별로 꼼꼼하지도 못하면서 완벽을 추구해야겠다는 생각만 앞선 이들한테는 더욱 그렇다. 계약 만료나 직장 변동 등으로 이사를 하게 되는데 대충 일 년 전부터 고통이 시작된다.&lt;/p&gt;
 &lt;p&gt;그중에서 가장 나를 괴롭히는 것은 내가 궁극적으로 원하는 주거 형태와 현실적으로 강제되는 주거 형태가 다르다는 것이다. 궁극적인 주거 형태는 단독 주택이다. 아무에게도 방해 받지 않는 공간을 꿈꾼다. 텃밭, 작업실, 음악 감상실 같은 것들은 부수적이고 방해 받지 않을 공간에 대한 욕망이 제일 큰 것 같다. 빌라, 오피스텔, 아파트 같은 공동 주거 형태는 아무리 익명이 보장된다고 해도 서로를 간섭할 수 밖에 없다. 층간 소음, 담배 냄새, 공동 질서 무시 등은 피할 수 없는 고통이다.&lt;/p&gt;
-
 &lt;p&gt;수도권에 직장을 가지고 있는 나에게 단독 주택 마련은 요원한 일이다. 은퇴를 해서 수도권을 벗어나야 가능성이 있다. 지금도 어쩔 수 없이 오피스텔이라는 공동 주거 공간에서 살고 있다. 아마도 지금 직장을 마지막으로 은퇴를 해야 할 것 같아서 요즘 다시 내가 원하는 주거 형태에 대해서 고민하고 있다. 그동안 돌아 다니면서 마음에 들었던 동네들을 지도로 살펴보고 인터넷을 통해서 부동산도 알아본다. 아파트에 살기는 정말 싫다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/namsan_raining.jpg&quot; alt=&quot;남산에서 바라본 서울&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;&lt;em&gt;어느 소나기 내리던 날 남산에서 바라다 본 서울 풍경. 2019&lt;/em&gt;&lt;/p&gt;
 </description>
-        <pubDate>Wed, 28 Jan 2026 23:18:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601282318</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601282318</guid>
-        
-        <category>아파트</category>
-        
-        <category>은퇴</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>금주</title>
-        <description>&lt;p&gt;금주 일주차. 임플란트를 시작하면서 반 강제 금주 중이다. 병원에서 최소 2주 정도는 술을 마시지 말라고 해서 그렇게 하고 있다. 금단 증상 같은 것이 없는 것으로 봐서 심각한 알콜 중독은 아닌 것 같다. 하루의 마무리로 시원한 맥주 한 잔이 생각나긴 하지만 안마셔도 그만 이란 생각이 든다. 덕분에 시간이 많이 남는다. 안주 만들어서 술 한잔 하는 것이 일상이었는데 밥만 먹으니 허전하다. 남는 시간에 할 일이 없다. 무기력에서 꽤 빠져나왔지만 아직은 책을 읽거나 공부를 하거나 운동을 할만큼 의욕이 충만하지는 않다. 작년보다는 나아졌으니 조금만 더 노력을 해보자.&lt;/p&gt;
-
+      <pubDate>Wed, 28 Jan 2026 23:18:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601282318</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601282318</guid>
+      <category>아파트</category>
+      <category>은퇴</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>금주</title>
+      <description>&lt;p&gt;금주 일주차. 임플란트를 시작하면서 반 강제 금주 중이다. 병원에서 최소 2주 정도는 술을 마시지 말라고 해서 그렇게 하고 있다. 금단 증상 같은 것이 없는 것으로 봐서 심각한 알콜 중독은 아닌 것 같다. 하루의 마무리로 시원한 맥주 한 잔이 생각나긴 하지만 안마셔도 그만 이란 생각이 든다. 덕분에 시간이 많이 남는다. 안주 만들어서 술 한잔 하는 것이 일상이었는데 밥만 먹으니 허전하다. 남는 시간에 할 일이 없다. 무기력에서 꽤 빠져나왔지만 아직은 책을 읽거나 공부를 하거나 운동을 할만큼 의욕이 충만하지는 않다. 작년보다는 나아졌으니 조금만 더 노력을 해보자.&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/viento_11.jpg&quot; alt=&quot;비엔토 통영&quot; /&gt;&lt;/p&gt;
-
 &lt;p&gt;새 해 비엔토, 통영.&lt;/p&gt;
 </description>
-        <pubDate>Mon, 26 Jan 2026 23:08:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601262308</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601262308</guid>
-        
-        <category>맥주</category>
-        
-        <category>금주</category>
-        
-        <category>무기력</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>미니멀리즘</title>
-        <description>&lt;p&gt;사진을 찍은 일이 재미있었다. 평범한 풍경도 뷰파인더를 통해서 보면 그럴싸해 보였다. ‘작은 풍경’ 을 필름에 담아 간직할 수 있다는 것은 시간을 가질 수 있는 유일한 방법 같았다. 도시의 밤 풍경을 담아보려고 낡은 필름 카메라를 들고 골목을 참 많이 돌아 다녔다. DSLR 을 잠시 사용해봤지만 ‘사진 찍는 맛’이 없어 다시 필름으로 돌아갔다.  렌즈 수리에도 취미를 붙여 이베이 같은 해외 경매사이트에서 고장난 물건을 싸게 사들여 연습했다. 나중에는 어느정도 자신도 붙었다.&lt;/p&gt;
-
+      <pubDate>Mon, 26 Jan 2026 23:08:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601262308</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601262308</guid>
+      <category>맥주</category>
+      <category>금주</category>
+      <category>무기력</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>미니멀리즘</title>
+      <description>&lt;p&gt;사진을 찍은 일이 재미있었다. 평범한 풍경도 뷰파인더를 통해서 보면 그럴싸해 보였다. ‘작은 풍경’ 을 필름에 담아 간직할 수 있다는 것은 시간을 가질 수 있는 유일한 방법 같았다. 도시의 밤 풍경을 담아보려고 낡은 필름 카메라를 들고 골목을 참 많이 돌아 다녔다. DSLR 을 잠시 사용해봤지만 ‘사진 찍는 맛’이 없어 다시 필름으로 돌아갔다.  렌즈 수리에도 취미를 붙여 이베이 같은 해외 경매사이트에서 고장난 물건을 싸게 사들여 연습했다. 나중에는 어느정도 자신도 붙었다.&lt;/p&gt;
 &lt;p&gt;나이가 들면서 눈도 나빠지고 시간이 무한하지 않다는 것을 절실히 느끼며 많은 취미를 접었는데 그중에 필름이 첫번째다. 오랫동안 방치되어 있는 렌즈들이 늘 마음의 짐이었다. 정리하려면  렌즈들을 판매용으로 촬영하고 편집해서 온라인 장터에 올리고 가격을 흥정해서 거래를 해야하는데 오랜 무기력에 빠져있던 내게는 시도조차 버거운 일이었다. 그러다가 작년 말에 도저히 안되겠다 싶어 우선 촬영부터 시작했다. 휴대폰 삼각대를 설치해서 촬영했다. 생각만큼 어려운 일도 아니었다.  그 다음은 제품 사진들을 편집해서 활동하던 온라인 사이트에 올렸다. 그리고 우여곡절이 있었지만 오늘로서 렌즈는 전부 팔렸다.&lt;/p&gt;
-
 &lt;p&gt;중고를 팔아 돈을 만들겠다는 의미보다 필요없는 것을 덜어낸다는 생각으로 한 일이다. 소위 미니멀리즘 실천의 하나인데 물건을 하나씩 덜어낼 때마다 얻는 만족이 상당히 크다. 렌즈들은 어쩔 수 없이 동호회의 힘을 빌렸지만 다른 잡동사니는 중고거래 플랫폼 ‘당근’을 이용하고 있다. 작년 가을쯤 이사를 결정하면서 많이 덜어냈다. 내가 바라는 ‘미니멀’ 한 내 방의 모습은 마치 선승의 방처럼, 한 켠에는 소박한 이부자리가 개어져 있고 흰 벽에는 한 두벌의 옷이 걸려있으며 구석 낡은 책상에는 책 몇 권이 놓여 있는 풍경이다.&lt;/p&gt;
-
 &lt;p&gt;간소하게 사는 일이 참 쉽지 않다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/K24_28.jpg&quot; alt=&quot;판매를 위해 촬영했던 펜탁스 렌즈&quot; /&gt;&lt;/p&gt;
 </description>
-        <pubDate>Fri, 23 Jan 2026 21:40:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601232140</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601232140</guid>
-        
-        <category>카메라</category>
-        
-        <category>펜탁스</category>
-        
-        <category>필름</category>
-        
-        <category>당근</category>
-        
-        <category>미니멀리즘</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>청소</title>
-        <description>&lt;p&gt;샤오미 무선 청소기를 쓰다가 최근 유선 청소기로 바꿨다. 한번 충전하며 방 세 개와 거실 한 개 청소가 아슬아슬하게 가능하긴 했지만 불편했다. 밧데리만 교체해볼까 했지만 배보다 배꼽이 큰 상황이라 그냥 유선으로 바꿨는데 매우 만족한다. 힘도 더 세고 가볍다.&lt;/p&gt;
-
+      <pubDate>Fri, 23 Jan 2026 21:40:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601232140</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601232140</guid>
+      <category>카메라</category>
+      <category>펜탁스</category>
+      <category>필름</category>
+      <category>당근</category>
+      <category>미니멀리즘</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>청소</title>
+      <description>&lt;p&gt;샤오미 무선 청소기를 쓰다가 최근 유선 청소기로 바꿨다. 한번 충전하며 방 세 개와 거실 한 개 청소가 아슬아슬하게 가능하긴 했지만 불편했다. 밧데리만 교체해볼까 했지만 배보다 배꼽이 큰 상황이라 그냥 유선으로 바꿨는데 매우 만족한다. 힘도 더 세고 가볍다.&lt;/p&gt;
 &lt;p&gt;청소기 교체를 계기로 별일 없으면 매일 아침 청소를 한다. 전에는 주말에 한번씩 청소기를 돌리고 걸레질을 했는데 매일 해보니 진작 이랬어야 했다는 생각이 든다. 매일 쌓이는 먼지가 많다는 것도 새삼 알았다. 발에 밟히는 바닥이 깨끗해지니 기분도 좋다. 조금 과장하면 일상이 바뀌는 기분이다. 절에서 청소를 수행의 중요한 방편으로 삼는 이유가 있구나. 이렇게 뒤늦게 또 배운다.&lt;/p&gt;
 </description>
-        <pubDate>Thu, 22 Jan 2026 07:35:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601220735</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601220735</guid>
-        
-        <category>청소</category>
-        
-        <category>수행</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>단죄</title>
-        <description>&lt;p&gt;한덕수 전 국무총리, 15년 구형 23년 선고, 법정 구속.&lt;/p&gt;
-
+      <pubDate>Thu, 22 Jan 2026 07:35:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601220735</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601220735</guid>
+      <category>청소</category>
+      <category>수행</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>단죄</title>
+      <description>&lt;p&gt;한덕수 전 국무총리, 15년 구형 23년 선고, 법정 구속.&lt;/p&gt;
 &lt;p&gt;계엄 발표부터 해제, 탄핵, 윤석열의 체포 방해, 한덕수, 최상목의 온갖 염병을 겪으면서 느꼈던 분노와 좌절을 한꺼번에 보상받는 기분이다. 사법부에 의해 명백히 내란으로 규정된 만큼 내란 가담자들  줄줄이 법의 단죄를 받기 바란다.&lt;/p&gt;
 </description>
-        <pubDate>Wed, 21 Jan 2026 21:02:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601212102</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601212102</guid>
-        
-        <category>내란</category>
-        
-        <category>계엄</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>IT Blues 2</title>
-        <description>&lt;p&gt;분노의 퇴근을 하고 이글을 쓴다. 그동안 IT 탈출을 여러번 시도했다가 실패해서 여기까지 왔다. 이번이 마지막이란 생각으로 버티고 있었는데 오늘은 임계점을 아슬아슬하게 넘나들었다. 작년부터 몇번의 고비를 거쳐 나름 안정 상태를 유지하는 듯 싶었는데 아니었나 보다. 회사에서 일어나는 모든 일들이 마음에 들지 않는다. 이런 나의 사정을 잘 아는 친구에게 전화해서 한참 하소연을 했다. 그의 조언은 회사에서 조금 더 ‘건조하게’ 지내보라는 것이다. 맞는 말이다.&lt;/p&gt;
-
+      <pubDate>Wed, 21 Jan 2026 21:02:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601212102</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601212102</guid>
+      <category>내란</category>
+      <category>계엄</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>IT Blues 2</title>
+      <description>&lt;p&gt;분노의 퇴근을 하고 이글을 쓴다. 그동안 IT 탈출을 여러번 시도했다가 실패해서 여기까지 왔다. 이번이 마지막이란 생각으로 버티고 있었는데 오늘은 임계점을 아슬아슬하게 넘나들었다. 작년부터 몇번의 고비를 거쳐 나름 안정 상태를 유지하는 듯 싶었는데 아니었나 보다. 회사에서 일어나는 모든 일들이 마음에 들지 않는다. 이런 나의 사정을 잘 아는 친구에게 전화해서 한참 하소연을 했다. 그의 조언은 회사에서 조금 더 ‘건조하게’ 지내보라는 것이다. 맞는 말이다.&lt;/p&gt;
 &lt;p&gt;전에도 이런 고민이 많았다. 그때 이후로도 IT 탈출은 번번이 실패했다. 더 이상의 실패가 없으려면 ‘건조하게’ 버티면서 다시 준비를 하는 수밖에 없다.&lt;/p&gt;
-
 &lt;p&gt;&lt;a href=&quot;https://kkueblog.github.io/post/200906061916&quot;&gt;2009년의 IT Blues&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Tue, 20 Jan 2026 22:09:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601202209</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601202209</guid>
-        
-        <category>밥벌이</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>나의 속도</title>
-        <description>&lt;p&gt;지난 주말 퇴근 시간을 앞두고 일을 마무리 하고 있었는데 다른 부서 사람이 내려 왔다. 그래서 커피 한 잔을 내리고 이런저런 얘기를 하는데 은근히 당신이 연봉을 지나치게 적게 받고 있다고 하는데 정말 그렇냐며 걱정하는 것인지 떠보려는 것인지 모를 태도로 물었다. 나도 그 문제에 대해서 불만을 가지고 있었기에 올 해 연봉 협상 (실제 이런 걸 할지는 모르겠지만) 할 때 몇가지 요구 조건을 내세워 합당한 대우를 받아야겠다고 생각을 하고 있었기에 잠시 더 얘기를 나누다 퇴근했다.&lt;/p&gt;
-
+      <pubDate>Tue, 20 Jan 2026 22:09:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601202209</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601202209</guid>
+      <category>밥벌이</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>나의 속도</title>
+      <description>&lt;p&gt;지난 주말 퇴근 시간을 앞두고 일을 마무리 하고 있었는데 다른 부서 사람이 내려 왔다. 그래서 커피 한 잔을 내리고 이런저런 얘기를 하는데 은근히 당신이 연봉을 지나치게 적게 받고 있다고 하는데 정말 그렇냐며 걱정하는 것인지 떠보려는 것인지 모를 태도로 물었다. 나도 그 문제에 대해서 불만을 가지고 있었기에 올 해 연봉 협상 (실제 이런 걸 할지는 모르겠지만) 할 때 몇가지 요구 조건을 내세워 합당한 대우를 받아야겠다고 생각을 하고 있었기에 잠시 더 얘기를 나누다 퇴근했다.&lt;/p&gt;
 &lt;p&gt;주말에 영 기분이 찜찜하고 나빴던 것이 그 때 나눈 대화 때문인 것 같다. 회사 동료에게 절대 진심을 말하지 말것, 이것이 내 오랜 직장 생활에서 나를 지키는 방법이었는데 잊었던 것 같다. 내가 직장 생활에 흥미가 없고 가능한 빨리 은퇴하는 것이 목표이고 그것이 일정 주기로 계속 실패해서 지금까지 직장인으로 살고 있다는 것과는 별개로 나는 지금 이 회사에서 대체로 나의 涑度로 가고 있다고 생각했다. 그런데 몇마디 말로 페이스가 흔들려 버린 것이다.&lt;/p&gt;
-
 &lt;p&gt;사회적 자아를 잘 분리하지 못하고 최근 분위기에 휩쓸려 나도 모르게 이런저런 뒷담화에 동참했는데 결국 스스로 평판을 깍아 내리는 일 아닌가. 열심히 일해보려는 누군가의 의욕을 꺾었을 수도 있다. 회사를 다니는 이유는 각자 다 다를 것이다. 알 수도 없고 이해받을 수도 없는 것이다. 다시 나의 涑度로 돌아가야겠다. 그리고 절대로 진심을 말하지 말아야지.&lt;/p&gt;
-
 </description>
-        <pubDate>Sun, 18 Jan 2026 22:40:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601182240</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601182240</guid>
-        
-        <category>밥벌이</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>임플란트</title>
-        <description>&lt;p&gt;생애 첫 임플란트를 시작했다. 작년에 크라운을 씌웠던 오른쪽 어금니를 염증 때문에 발치했고  뼈가 차오르기를 기다려 오늘 나사를 박았다. 뼈가 차기는 했는데 부족해서 뼈 이식이란 것도 병행했다. 사진에 보면 뼈가 덜 차오른 것처럼 보인다. 이식한 뼈와 나사와 완전히 결합되기 까지 4개월 정도 걸린다고 한다. 오래 걸리는 일이다. 잠시 대기하는 동안 치과 의자에 앉아서 이전 환자의 차트를 얼핏 봤는데 사진에 보이는 나사만 다섯개다.&lt;/p&gt;
-
+      <pubDate>Sun, 18 Jan 2026 22:40:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601182240</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601182240</guid>
+      <category>밥벌이</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>임플란트</title>
+      <description>&lt;p&gt;생애 첫 임플란트를 시작했다. 작년에 크라운을 씌웠던 오른쪽 어금니를 염증 때문에 발치했고  뼈가 차오르기를 기다려 오늘 나사를 박았다. 뼈가 차기는 했는데 부족해서 뼈 이식이란 것도 병행했다. 사진에 보면 뼈가 덜 차오른 것처럼 보인다. 이식한 뼈와 나사와 완전히 결합되기 까지 4개월 정도 걸린다고 한다. 오래 걸리는 일이다. 잠시 대기하는 동안 치과 의자에 앉아서 이전 환자의 차트를 얼핏 봤는데 사진에 보이는 나사만 다섯개다.&lt;/p&gt;
 &lt;p&gt;치과 기술이 이렇게 발전하기 전까지 사람들은 어떻게 살았지? 생각해보면 할머니는 남은 이가 별로 없었다. 이가 없으면 잇몸으로, 그렇게 사셨다. 이제 어쩔 수 없이 2주 동안은 꼼작없이 금주해야 한다. 이참에 금주와 다이어트를 해볼 수 있겠다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/implant.jpg&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
-
 </description>
-        <pubDate>Sat, 17 Jan 2026 20:17:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601172017</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601172017</guid>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>버드와이저</title>
-        <description>&lt;p&gt;맥주를 언제부터 좋아했는지 기억이 가물가물하다. 술을 별로 좋아하지 않아서 평생 마시지 않겠다고 다짐했던 기억은 있다. 그러나 핏줄은 속이지 못한다고 지금은 어엿한 알중이 되었다. 소주 안주 중에 맛있는 것들이 많아서 소주로 시작했지만 특유의 향을 견딜 수가 없어서 맥주로 전향했고 지금까지 맥덕으로 살고 있다.&lt;/p&gt;
-
+      <pubDate>Sat, 17 Jan 2026 20:17:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601172017</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601172017</guid>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>버드와이저</title>
+      <description>&lt;p&gt;맥주를 언제부터 좋아했는지 기억이 가물가물하다. 술을 별로 좋아하지 않아서 평생 마시지 않겠다고 다짐했던 기억은 있다. 그러나 핏줄은 속이지 못한다고 지금은 어엿한 알중이 되었다. 소주 안주 중에 맛있는 것들이 많아서 소주로 시작했지만 특유의 향을 견딜 수가 없어서 맥주로 전향했고 지금까지 맥덕으로 살고 있다.&lt;/p&gt;
 &lt;p&gt;학교를 졸업하고 한동안 부모님 집에서 회사를 다녔다. 그러다가 문득 독립해야겠다는 생각이 들어 안양에 방을 얻어 나왔다. 내가 벌어서 전기세도 내도 가스비도 내야겠다는 단순한 생각이었다. 늦은 나이라고 생각했는데 서른 갓 넘은 나이가 요즘에 비하면 그리 늦은 나이도 아닌 것 같다.&lt;/p&gt;
-
 &lt;p&gt;명학역에서 가까운 오피스텔이었는데 요즘같은 오피스텔을 생각하면 오산이다. 주거용이긴 했으나 한 채를 샌드위치 판넬 같은 것으로 벽을 쳐서 두 개로 분할한 사무실이었다. 음악을 조금만 크게 틀거나 심지어 방귀를 뀌어도 옆 방에서 들릴만한, 사생활 보호 따위는 전혀 안되는 열악한 공간이었다. 20층이 넘는 건물이었는데 주거용으로 사용하는 사람은 나를 포함 서너 가구 밖에 되지 않았던 것 같다. 야근을 하고 명학역에 내려 오피스텔을 바라보면 불이 켜진 층이 내가 살던 층과 그 위 아래로 한 두개 층밖에 없었다.&lt;/p&gt;
-
 &lt;p&gt;엘리베이터도 무척 낡아서 문이 열리면 단차가 있어 계단 오르듯 올라타야 했고 움직이기 시작하면 끼익대는 소리가 금방이라도 추락할 듯 공포스러웠다. 내가 사는 층에 내려서 좌우를 보면 깜깜한 복도가 집어 삼킬 듯이 펼쳐져 있었는데 살면서 무섭다는 생각을 한 적은 없던 것 같다. 음악을 마음껏 크게 틀어놓고 바닥을 쿵쿵 울리면서 운동을 하고 침대에 누워 책을 읽었다. 한 여름 장마에 틀어박혀 반지제왕을 읽었던 기억이 아직도 선명하다. 싸구려 방이었지만 창문 밖의 불빛을 바라보면서 시티 라이프란 이런 것이구나 하는 감상에 젖어 지냈다.&lt;/p&gt;
-
 &lt;p&gt;사회 초년생이었던지라 부동산 계약도 처음이었다. 인터넷을 통해서 전세계약에 대해서 공부를 하긴 했지만 걱정이 많았다. 물건 주인의 신원을 확인하고 주인과 직접 계약해야한다고 해서 그렇게 했다. 문제는 계약 해지였다. 2년을 채우지 못하고 방을 빼게 되었는데 집주인은 미국에 나가 있고 대리인인 친구가 마무리를 하러 온다고 하길래 나는 다시 원칙을 내세워 무조건 주인과 하겠다고 우겼다. 젊은 혈기에 눌렸는지 모르겠지만 계약을 위해서 집주인은 귀국을 했다.&lt;/p&gt;
-
 &lt;p&gt;오피스텔로 들어온 집주인 아저씨는 데이빗 핫셀 호프 풍의 머리 모양을 하고 티셔츠에 청바지를 입고 있었다. 방을 쓱 둘러보더니 자기는 원래 이곳에 바를 설치하고 싶었다는 둥 스몰토크를 시도했다. 어린 나는 계약이라는 목적에만 몰두해서 뻣뻣하게 굴었다. 중개인을 기다리면서 어색한 시간이 길어졌는데 냉장고에 마실 물은 없고 마침 버드와이저 몇 병이 있어 그 분께 권했다. 정오도 되기 전 이른 시간었는데 아저씨는 쿨하게 마실까? 하면서 한 병을 쭉 마셨다. 그러더니 나를 보면서 우리 친구하면 되겠네, 이런 얘기를 했다.&lt;/p&gt;
-
 &lt;p&gt;생각해보면 나이차가 못해도 열 살 이상을 되었을 것이고 원칙 운운하면서 뻣뻣하게 구는 젊은 친구가 우습게 보였을 수도 있다. 그럼에도 불구하고 잔뜩 긴장해서 날이 서있던 내게 소위 갑질도 하지 않고 서툴게 내민 맥주도 흔쾌히 마시면서 친구하자고 손을 내밀어준 그 아저씨가 지금 생각하면 참 고맙다.&lt;/p&gt;
-
 &lt;p&gt;그 당시 대부분의 친구들이 밀러를 마실 때 나는 버드와이저를 마셨다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2026/verbvinyl.jpg&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
 </description>
-        <pubDate>Wed, 14 Jan 2026 01:20:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601140120</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601140120</guid>
-        
-        <category>맥주</category>
-        
-        
-        <category>낡은서랍</category>
-        
-      </item>
-    
-      <item>
-        <title>1Q84</title>
-        <description>&lt;p&gt;오랫동안 나를 지배하고 있는 생각이 있다. 그것은 원초적이고 근원적인 어떤 그리움 같은 것인데 정확하게 설명하기 어렵다. 아주 오래된 생각이다. 태어나서 부터 혹은 그 이전 일지도 모른다. 꿈속에서 나타난 적도 있고 현실에서 느꼈던 적도 있다. 오랫동안 반복되다 보니 그것이 체험한 것인지 상상의 산물인지도 이제 헷갈린다.&lt;/p&gt;
-
+      <pubDate>Wed, 14 Jan 2026 01:20:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601140120</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601140120</guid>
+      <category>맥주</category>
+      <category>낡은서랍</category>
+    </item>
+    <item>
+      <title>1Q84</title>
+      <description>&lt;p&gt;오랫동안 나를 지배하고 있는 생각이 있다. 그것은 원초적이고 근원적인 어떤 그리움 같은 것인데 정확하게 설명하기 어렵다. 아주 오래된 생각이다. 태어나서 부터 혹은 그 이전 일지도 모른다. 꿈속에서 나타난 적도 있고 현실에서 느꼈던 적도 있다. 오랫동안 반복되다 보니 그것이 체험한 것인지 상상의 산물인지도 이제 헷갈린다.&lt;/p&gt;
 &lt;p&gt;그것을 촉발하는 것들은 몇가지가 있다. 맑은 하늘, 깜깜한 어둠, 노을 이런 것들이다. 꽤 오래 전 친구들과 극장에 가서 영화를 보는데 영화가 시작하기 전에 태고적 공룡들이 뛰노는 모습의 오프닝이 있었다. 그 때 머리가 멍해지면서 그 ‘감각’이 일어났다. 수 년 전에 파주의 야트막한 산 길을 친한 사람들과 함께 산책한 적이 있다. 저녁을 먹고 난 참이라 해는 이미 졌고 시골이라 가로등도 없는 깜깜한 길을 걷다보니 또 그 감각이 일어났다.&lt;/p&gt;
-
 &lt;p&gt;어릴 적에는 꿈에서 그런 느낌을 많이 받았다. 꿈을 꾸면서도 아, 이런 느낌은 매우 익숙한데, 하면서 깨는 것이다. 무엇인지 알 것 같은데 아스라이 사라져가는 그 감각은 다른 형태로 계속 반복된다.  알 것 같은데 알 수 없는 그것을 나는 여전히 찾고 있다. 이런 생각을 주변 친구들한테 말해봤지만 크게 공감을 얻지는 못했다.&lt;/p&gt;
-
 &lt;p&gt;나는 하루키의 소설을 좋아해서 그의 책ᅟ들은 거의 다 읽었는데 1Q84에서 덴고가 하늘의 별, 아니면 달이 었는지를 보면서 어떤 그리움에 대해서 얘기하는 장면이 나온다. 하루키가 나와 같은 감각을 느꼈는지 모르겠지만 그 구절을 읽었을 때 가슴이 뛰었다.&lt;/p&gt;
-
 &lt;p&gt;술을 한 잔 마셨더니 감정이 다시 말랑해진다. 아주 따뜻했던 봄날 어쩌면 가을의 단상이 떠오른다. 우울에 깊게 빠져있던 때였다. 무작정 강원도 홍천에 있는 아는 형님 집으로 차를 몰고 갔다. 좀 쉬러 왔다고 말하고는 한 이틀 계속 잠만 잤다. 중천에 해가 뜰 때까지 자리에 누워있는 나를 집주인은 깨우지 않았다. 나는 새소리에 깨고 물을 마시고 밥을 먹고 다시 잤다. 그렇게 쉬다가 다시 집으로 돌아가는 길은 눈이 부시도록 환했다. 봄이었는지 가을이었는지 잘 모르겠지만 비현실적으로 환했던 저승같던 그 길을 지나서 나는 집으로 돌아왔다.&lt;/p&gt;
-
 &lt;p&gt;그 길이 가끔 생각난다.&lt;/p&gt;
 </description>
-        <pubDate>Mon, 12 Jan 2026 00:21:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601120021</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601120021</guid>
-        
-        <category>우울증</category>
-        
-        <category>그리움</category>
-        
-        <category>1Q84</category>
-        
-        <category>하루키</category>
-        
-        
-        <category>낡은서랍</category>
-        
-        <category>書齋</category>
-        
-      </item>
-    
-      <item>
-        <title>사뎅이</title>
-        <description>&lt;p&gt;리얼리티니 서바이벌이니 하는 쇼 프로그램을 좋아하지 않는다. 그러다 뒤늦게 흑백요리사를 봤는데 생각보다 재미있었다. 출연한 요리사 중에서 (나는 셰프라는 말을 별로 좋아하지 않는다) 최강록이라는 사람에 관심이 생겼다. 그의 말은 어눌하지만 확실한 전달력을 가지고 있다. 상투적인 표현이 없고 예상하는 답변 대신 오히려 질문을 던지고 달변이 아닌 눌변과 쉼표로 긴장을 유도한다. 타고난 것인지 전략인지 모르겠지만 재밌는 사람이다.&lt;/p&gt;
-
+      <pubDate>Mon, 12 Jan 2026 00:21:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601120021</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601120021</guid>
+      <category>우울증</category>
+      <category>그리움</category>
+      <category>1Q84</category>
+      <category>하루키</category>
+      <category>낡은서랍</category>
+      <category>書齋</category>
+    </item>
+    <item>
+      <title>사뎅이</title>
+      <description>&lt;p&gt;리얼리티니 서바이벌이니 하는 쇼 프로그램을 좋아하지 않는다. 그러다 뒤늦게 흑백요리사를 봤는데 생각보다 재미있었다. 출연한 요리사 중에서 (나는 셰프라는 말을 별로 좋아하지 않는다) 최강록이라는 사람에 관심이 생겼다. 그의 말은 어눌하지만 확실한 전달력을 가지고 있다. 상투적인 표현이 없고 예상하는 답변 대신 오히려 질문을 던지고 달변이 아닌 눌변과 쉼표로 긴장을 유도한다. 타고난 것인지 전략인지 모르겠지만 재밌는 사람이다.&lt;/p&gt;
 &lt;p&gt;요리사 최강록이라는 사람에 대한 얘기는 나중에 더 해보고 싶다. 오늘 내가 하고 싶은 이야기는 그가 출연한 예능 프로그램, ‘주관식당’에서 내놓은 어떤 음식에 대한 것이다. 나는 어찌어찌 해서 대학에 들어갔다. 그 시절에는 신입생 환영회가 있었고 그 날은 무조건 끝까지 마시는 날이었다. 술에 대한 반감이 있던 나는 (지금은 술을 안마시는 사람에 대한 반감이 있다) 적당히 깨작거렸지만 분위기도 있고 젊은 혈기도 있어 꽤 마셨던 것 같다. 그렇게 다들 만취했을 때 선배가 나와 몇몇 신입생 무리를 택시에 태워 어딘가로 데려갔다. 시간은 이미 자정을 넘겼고 ‘어른들의 음주문화’에 익숙하지 않던 나에게 새로운 세상이 펼쳐졌다. 모두가 잠들어야 마땅한 시간에 그곳은 불야성이었고 옆사람과 닿을 듯 붙어 있는 테이블들은 거의 만석이었다. 테이블 위에 올려져 있던 휴대용 버너 소위 ‘부루스타’에서는 정체 불명의 음식이 끓고 있었는데 그것이 내가 처음 먹어본 ‘사뎅이’ᅟ였다.&lt;/p&gt;
-
 &lt;p&gt;사뎅이란 음식은 다른 지역에서도 그렇게 부르는지 모르겠으나 수원에서 감자탕을 부르는 말이었다. 이미 취했고 배도 불렀지만 낡은 냄비 안에 담겨 있는 얼큰해 보이는 국물과 수북히 쌓여있는 뿌짐한 등뼈는 식욕을 다시 자극했다. 맛있게 먹었던 것 같다. 밤이 되면 집에 들어가 자는 것 밖에 몰랐던 범생이로서는 이런 밤의 문화가 있다는 것에 흥분했던 것 같다. 돌이켜보며 선배 나이도 스물 갓 넘겼을 것이었는데 그 때는 그가 위대해 보였다. 선배는 나와 몇 동기들을 택시에 태워 보내주고 돌아갔다.&lt;/p&gt;
-
 &lt;p&gt;그곳은 수원 지동시장의 한 골목이었던 것 같다. 아직도 사뎅이라는 이름으로 감자탕을 팔고 있는지는 모르겠다. 음식은 추억을 먹는다고 하는데 내게 감자탕의 첫경험은 수원 지동시장의 사뎅이였고 그 맛이 감자탕의 기준이 되었다. 날씨도 추워졌으니 오랜 친구 불러서 감자탕에 한 잔 해야겠다.&lt;/p&gt;
-
 </description>
-        <pubDate>Sat, 10 Jan 2026 19:18:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202601101918</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202601101918</guid>
-        
-        <category>감자탕</category>
-        
-        <category>사뎅이</category>
-        
-        <category>지동시장</category>
-        
-        
-        <category>낡은서랍</category>
-        
-      </item>
-    
-      <item>
-        <title>세모</title>
-        <description>&lt;p&gt;세모.&lt;/p&gt;
-
+      <pubDate>Sat, 10 Jan 2026 19:18:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202601101918</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202601101918</guid>
+      <category>감자탕</category>
+      <category>사뎅이</category>
+      <category>지동시장</category>
+      <category>낡은서랍</category>
+    </item>
+    <item>
+      <title>세모</title>
+      <description>&lt;p&gt;세모.&lt;/p&gt;
 &lt;p&gt;2025년을 어떻게 표현하면 좋을까 생각해봤다.&lt;/p&gt;
-
 &lt;p&gt;터널의 끝.&lt;/p&gt;
-
 &lt;p&gt;꽤 오랫동안 고난의 행군 같은 시간이 이어졌다. 한 가지 일이 끝나면 한숨 돌리기도 전에 다른 일이 닥쳤다. 저녁에 TV 보고 편하게 맥주 한 잔 마시는 여유를 한 동안 느끼지 못했다. 몇년간 그랬던 것 같다. 올 해 초를 지나면서 큰 일들이 정리되기 시작했고 세모인 지금은 자잘한 일들 까지도 많이 정리됐다. 덕분에 저녁에 마시는 맥주의 양이 늘어나긴 했지만  그야말로 긴 터널의 끝을 빠져나온 것 같다.&lt;/p&gt;
-
 &lt;p&gt;우울과 무기력에서도 조금 벗어난 것 같다. 그동안 방치해놨던 일상을 조금씩 되살리고 있다. 내년에는 사진도 다시 좀 찍고 블로그에 일기도 열심히 쓰고 살도 빼고 운동도 하고 하여튼 좀 더 열심히 살아봐야지.&lt;/p&gt;
-
 </description>
-        <pubDate>Wed, 31 Dec 2025 23:30:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202512312330</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202512312330</guid>
-        
-        <category>우을증</category>
-        
-        <category>무기력</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>더밤</title>
-        <description>&lt;p&gt;합정동에 있는 수제맥주 펍 ‘더밤(The Barm Pub)’에 다녀왔다. 이곳 사장님은 오래 전 연남동에 있던 수제맥주 펍 크래프트원에서 매니저로 일했다. 그 이후 독립을 해서 크래프트 발리라는 이름으로 합정동에 펍을 냈고 제법 사람들이 많이 찾았으나 코로나 시절을 겪으면서 매출이 급감하자 떡볶이 등을 파는 좀더 대중적인 술집 ‘매콤’으로 변신했다. 그리고 어느정도 사정이 나아지자 더밤이란 이름의 수제맥주 펍으로 복귀를 해서 현재까지 운영하고 있던 터였다.&lt;/p&gt;
-
+      <pubDate>Wed, 31 Dec 2025 23:30:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202512312330</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202512312330</guid>
+      <category>우을증</category>
+      <category>무기력</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>더밤</title>
+      <description>&lt;p&gt;합정동에 있는 수제맥주 펍 ’더밤(The Barm Pub)’에 다녀왔다. 이곳 사장님은 오래 전 연남동에 있던 수제맥주 펍 크래프트원에서 매니저로 일했다. 그 이후 독립을 해서 크래프트 발리라는 이름으로 합정동에 펍을 냈고 제법 사람들이 많이 찾았으나 코로나 시절을 겪으면서 매출이 급감하자 떡볶이 등을 파는 좀더 대중적인 술집 ‘매콤’으로 변신했다. 그리고 어느정도 사정이 나아지자 더밤이란 이름의 수제맥주 펍으로 복귀를 해서 현재까지 운영하고 있던 터였다.&lt;/p&gt;
 &lt;p&gt;얼마전에 인스타그램에 영업종료에 대한 공지가 떠서 아쉬운 마음에 방문하게 됐다. 자세한 사정은 모르겠으나 임대계약은 이미 종료되었고 잠시 쉬면서 다음 가게를 알아보는 중이라고 했다. 업종은 비슷하겠지만 수제맥주 전문은 아닐 것 같다. 수제맥주에 한참 빠져살던 시기에 참새 방앗간처럼 찾던 곳인데 아쉽다. 내 열정도 이제는 이전만 못하고 익숙하던 것들이 변하거나 사라진다. 나이가 든다.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2025/thebam.jpg&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 28 Dec 2025 03:40:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202512280340</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202512280340</guid>
-        
-        <category>맥주</category>
-        
-        
-        <category>낡은서랍</category>
-        
-      </item>
-    
-      <item>
-        <title>기차의 꿈</title>
-        <description>&lt;p&gt;&lt;a href=&quot;https://www.imdb.com/title/tt29768334&quot; target=&quot;_blank&quot;&gt;Train Dreams (2025) - IMDb&lt;/a&gt;&lt;/p&gt;
-
+      <pubDate>Sun, 28 Dec 2025 03:40:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202512280340</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202512280340</guid>
+      <category>맥주</category>
+      <category>낡은서랍</category>
+    </item>
+    <item>
+      <title>기차의 꿈</title>
+      <description>&lt;p&gt;&lt;a target=&quot;_blank&quot; rel=&quot;noopener&quot; href=&quot;https://www.imdb.com/title/tt29768334&quot;&gt;Train Dreams (2025) - IMDb&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;로버트 그레이니어는 철도 건설 현장에서 벌목꾼으로 일하는 일용직 노동자다. 그의 전사에 대한 묘사는 없다. 어린시절 기차를 타고 아이다호까지 왔다는 기억이 있을 뿐이다. 가진 것 없는 그는 철도 건설에 필요한 나무를 톱질해서 쓰러트리고 잔가지를 정리하는 따위의 힘들지만 단순한 일을 반복하면서 겨우 살아간다.&lt;/p&gt;
-
 &lt;p&gt;그 당시 철도 건설에 중국인들이 많이 동원된 것 같다. 같이 일하는 무리 중에 한 중국인이 어떤 이유인지는 알 수 없으나 사람들에게 끌려가 살해된다. 현장에 있던 그는 그것을 바라만 볼 뿐 어찌하지 못한다. 그 기억은 그를 평생 괴롭힌다.&lt;/p&gt;
-
 &lt;p&gt;고단한 삶에도 잠시 빛이 든다. 교회에서 한 여인을 만나 결혼을 하고 집도 짓고 정착해서 가정을 꾸린다. 아이도 생긴다. 그러나 하는 일은 단순한 벌목꾼을 벗어나지 못해 일을 찾아 먼 길을 오간다. 그래도 돌아올 집이 있는 그는 행복해 보인다. 그러나 행복은 길지 않다. 멀리 일을 나갔다 돌아오는 기차 안에서 마을이 불타고 있는 것을 보고 황급히 집으로 향했지만 부인과 아이는 온데 간데 없고 집은 불에 타 내려 앉았다.&lt;/p&gt;
-
 &lt;p&gt;로버트는 부인과 아이를 찾아 온 마을을 돌아다니지만 찾지 못한다. 그는 가족이 돌아올지 모른다는 생각으로 잿더미가 된 집터에서 떠나지 못하고 변변한 가림막도 없는 그곳에서 먹고 잔다. 하지만 그것이 헛된 희망인 것을 스스로도 알았을 것이다. 다만 로버트는 그 거대한 상실을 받아들일 용기가 없었던 것 같다. 시간이 흐르고 상처가 조금 나아졌을 때 그는 다시 천막을 짓고 나무를 잘라서 오두막을 짓는다. 마을에서 잡일을 하면서 돈을 모아 조그만 운송 사업도 시작한다. 새로운 인연도 만난다.&lt;/p&gt;
-
 &lt;p&gt;로버트는 그렇게 홀로 살다가 죽는다.&lt;/p&gt;
-
 &lt;p&gt;근현대사에 약한 나는 미국 서부 개척의 역사라든지 골드러시 따위나 철도나 교량건설에 동원된 중국인 혹은 원주민에 대한 착취 같은 일들에 대해서 아는 것이 별로 없다. 늘 공부해야겠다는 부담만 가지고 있다. 그런 배경 지식이 있다면 이 영화를 이해하는데 도움이 될 것이지만 그런 지식 없이 보더라도 이 영화는 묵직하면서 뻐근한 감동을 준다.&lt;/p&gt;
-
 &lt;p&gt;인류보다 오래 살아남은 나무들을 함부로 베어서 벌을 받을 것이라는 동료 벌목꾼의 말이나 중국인 동료를 괴롭히고 끝내 죽게한 것에 대한 죄책감에 시달리는 모습 그리고 결국 그 불행이 가족에까지 미치는 전개는 미국 역사에 대한 반성 같아 보인다.&lt;/p&gt;
-
 &lt;p&gt;로버트 그레이니어의 삶은 피해갈 수 없는 인간의 운명 그 자체 보여주는 것 같다. 그의 삶은 잠시의 행복이 있었을 뿐 고독했고 불행했다. 그가 불굴의 의지로 고난을 극복하고 행복을 쟁취하는 모습을 보여주지 않는다. 오히려 닥친 불행과 상실을 받아들이지 못하고 오랫동안 방황하는 모습을 보여준다. 그가 상실을 딛고 일어선 것은 아마도 시간의 힘과 친구의 보살핌 그리고 스스로의 의지일 것이다. 그리고 아무 것도 남기지 않고 홀로 죽는다. 그리고 그것이 인생이다, 라고 말해주는 것 같다.&lt;/p&gt;
-
 &lt;p&gt;데니스 존슨이 쓴 원작을 한번 읽어보고 싶다.&lt;/p&gt;
-
 </description>
-        <pubDate>Thu, 25 Dec 2025 00:20:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202512250020</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202512250020</guid>
-        
-        <category>영화</category>
-        
-        <category>독서</category>
-        
-        
-        <category>書齋</category>
-        
-      </item>
-    
-      <item>
-        <title>혼밥</title>
-        <description>&lt;p&gt;병원에서 약을 처방받아 나오는 길에 밥을 사먹을까 집에 들어가서 만들어 먹을까 고민하다가 우육면집에 들어갔다. 입구에 크리스마스 혼밥하시는 분들께는 칭타오 한 병을 드린다고 되어있었다. 키오스크로 우육면 한 그릇을 주문하고 다찌에 앉았다. 곧 직원이 내가 주문한 음식을 내 다찌 위에 올려 놓았다.&lt;/p&gt;
-
+      <pubDate>Thu, 25 Dec 2025 00:20:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202512250020</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202512250020</guid>
+      <category>영화</category>
+      <category>독서</category>
+      <category>書齋</category>
+    </item>
+    <item>
+      <title>혼밥</title>
+      <description>&lt;p&gt;병원에서 약을 처방받아 나오는 길에 밥을 사먹을까 집에 들어가서 만들어 먹을까 고민하다가 우육면집에 들어갔다. 입구에 크리스마스 혼밥하시는 분들께는 칭타오 한 병을 드린다고 되어있었다. 키오스크로 우육면 한 그릇을 주문하고 다찌에 앉았다. 곧 직원이 내가 주문한 음식을 내 다찌 위에 올려 놓았다.&lt;/p&gt;
 &lt;p&gt;“크리스마스 맥주 이벤트는 언제부터인가요?”&lt;/p&gt;
-
 &lt;p&gt;“앗, 오늘부터인데 맥주 드릴까요?”&lt;/p&gt;
-
 &lt;p&gt;“네, 그럼요.”&lt;/p&gt;
-
 &lt;p&gt;개이득이다. 마침 낮술 생각이 났는데 잘됐다. 이후 몇명의 (젋은)혼밥 손님이 왔으나 모두 맥주를 음료로 바꾸어 달라고 했다. 쯧, 재미없는 친구들.&lt;/p&gt;
-
 &lt;p&gt;&lt;img src=&quot;/assets/images/2025/leekee.jpg&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
-
 </description>
-        <pubDate>Wed, 24 Dec 2025 13:20:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202512241320</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202512241320</guid>
-        
-        <category>맥주</category>
-        
-        <category>혼밥</category>
-        
-        <category>음식</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>동지</title>
-        <description>&lt;p&gt;겨울비가 음산하게 내린다. 어제는 동지였다. 밤의 길이가 가장 길다. 그러니까 이제부터 낮이 조금씩 길어진다. 태양을 기준으로 본다면 동지가 한 해의 시작이 맞을 것이다. 실제로 동지를 기준으로 삼는 달력도 있었다고 한다. 낮이 길어진다고 해서 바로 겨울이 끝나지 않는다는 것을 나는 경험으로 알고 있다. 동지가 지나고 소한 대한이 지나고 입춘도 지나야 비로소 조금씩 따뜻해진다. 해는 길어지기 시작했지만 동장군의 위세는 이제부터 시작이다. 고통의 시간을 피할 수는 없다. 변하는 그 시간을 견뎌야 온다.&lt;/p&gt;
+      <pubDate>Wed, 24 Dec 2025 13:20:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202512241320</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202512241320</guid>
+      <category>맥주</category>
+      <category>혼밥</category>
+      <category>음식</category>
+    </item>
+    <item>
+      <title>동지</title>
+      <description>&lt;p&gt;겨울비가 음산하게 내린다. 어제는 동지였다. 밤의 길이가 가장 길다. 그러니까 이제부터 낮이 조금씩 길어진다. 태양을 기준으로 본다면 동지가 한 해의 시작이 맞을 것이다. 실제로 동지를 기준으로 삼는 달력도 있었다고 한다. 낮이 길어진다고 해서 바로 겨울이 끝나지 않는다는 것을 나는 경험으로 알고 있다. 동지가 지나고 소한 대한이 지나고 입춘도 지나야 비로소 조금씩 따뜻해진다. 해는 길어지기 시작했지만 동장군의 위세는 이제부터 시작이다. 고통의 시간을 피할 수는 없다. 변하는 그 시간을 견뎌야 온다.&lt;/p&gt;
 </description>
-        <pubDate>Tue, 23 Dec 2025 23:10:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202512232310</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202512232310</guid>
-        
-        <category>동지</category>
-        
-        <category>절기</category>
-        
-        <category>겨울비</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>루틴</title>
-        <description>&lt;p&gt;오늘도 나가서 걸었다. 하루 7,000보가 목표다. 운동의 의미가 아니라 무기력을 견디는 최소한의 움직임이다. 걷기가 운동 효과가 있으니 없으니 하는 것은 책상 물림들의 헛소리다. 몸을 일으켜 밖으로 나가는 것조차 도전인 사람도 있다. 아무것도 하지 않으면 가라앉을 뿐이다. 비상하는 것이 목표가 아니라 가라앉지 않는 것, 최소한 떠 있는 것이 목표다.&lt;/p&gt;
-
+      <pubDate>Tue, 23 Dec 2025 23:10:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202512232310</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202512232310</guid>
+      <category>동지</category>
+      <category>절기</category>
+      <category>겨울비</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>루틴</title>
+      <description>&lt;p&gt;오늘도 나가서 걸었다. 하루 7,000보가 목표다. 운동의 의미가 아니라 무기력을 견디는 최소한의 움직임이다. 걷기가 운동 효과가 있으니 없으니 하는 것은 책상 물림들의 헛소리다. 몸을 일으켜 밖으로 나가는 것조차 도전인 사람도 있다. 아무것도 하지 않으면 가라앉을 뿐이다. 비상하는 것이 목표가 아니라 가라앉지 않는 것, 최소한 떠 있는 것이 목표다.&lt;/p&gt;
 </description>
-        <pubDate>Mon, 22 Dec 2025 20:02:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202512222002</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202512222002</guid>
-        
-        <category>우울증</category>
-        
-        <category>무기력</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>산다는 것은</title>
-        <description>&lt;p&gt;살아간다는 것은 무의미를 견디는 것이다. 적어도 지금의 내게는 그렇다. 철이 들면서부터 의미를 찾겠다고 동분서주 했지만 여전히 잘 모르겠다. 의미를 찾지못했으니 무의미를 견디고 있을 수 밖에 없다.&lt;/p&gt;
-
+      <pubDate>Mon, 22 Dec 2025 20:02:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202512222002</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202512222002</guid>
+      <category>우울증</category>
+      <category>무기력</category>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>산다는 것은</title>
+      <description>&lt;p&gt;살아간다는 것은 무의미를 견디는 것이다. 적어도 지금의 내게는 그렇다. 철이 들면서부터 의미를 찾겠다고 동분서주 했지만 여전히 잘 모르겠다. 의미를 찾지못했으니 무의미를 견디고 있을 수 밖에 없다.&lt;/p&gt;
 </description>
-        <pubDate>Sun, 21 Dec 2025 23:33:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202512212333</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202512212333</guid>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
-      <item>
-        <title>카우보이 비밥</title>
-        <description>&lt;p&gt;카우보이 비밥을 다시 보고 있다. 오래전에 봤는데 어디까지 봤는지 기억이 나지 않는다. 재즈에 대해서 아주 단편적인 지식 밖에 없지만 음악이 좋다. 재즈를 들어보려고 노력했지만 아직 잘 들리지 않는다. 언젠가 좋아지는 날이 오겠지.&lt;/p&gt;
-
+      <pubDate>Sun, 21 Dec 2025 23:33:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202512212333</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202512212333</guid>
+      <category>일기</category>
+    </item>
+    <item>
+      <title>카우보이 비밥</title>
+      <description>&lt;p&gt;카우보이 비밥을 다시 보고 있다. 오래전에 봤는데 어디까지 봤는지 기억이 나지 않는다. 재즈에 대해서 아주 단편적인 지식 밖에 없지만 음악이 좋다. 재즈를 들어보려고 노력했지만 아직 잘 들리지 않는다. 언젠가 좋아지는 날이 오겠지.&lt;/p&gt;
 &lt;p&gt;일본 애니메이션의 전성기에 만들어진 작품이다. 현금사냥꾼과 SF를 버무린 어찌보면 흔해빠진 이야기지만 그 당시에는 신선했을 것이다. 동양에서 제작된 SF 물이 주는 묘한 감흥이 있다. 폐허가 된 미래 도시 곳곳에 걸려있는 한문 간판이 주는 이질감. 그것은 홍콩 여행에서 느끼는 감흥과 비슷하다. 번성한 상업도시, 철지난 영문 폰트로 쓰인 거리 이름들 사이 한문 가게 간판들이 보여주는, 미래와 과거가 공존하는 혼란스러운 느낌이 그것이다.&lt;/p&gt;
-
 &lt;p&gt;홍콩, 다시 가보고 싶다.&lt;/p&gt;
 </description>
-        <pubDate>Sat, 20 Dec 2025 00:06:00 +0900</pubDate>
-        <link>https://kkueblog.github.io/post/202512200006</link>
-        <guid isPermaLink="true">https://kkueblog.github.io/post/202512200006</guid>
-        
-        <category>홍콩</category>
-        
-        <category>애니</category>
-        
-        
-        <category>일기</category>
-        
-      </item>
-    
+      <pubDate>Sat, 20 Dec 2025 00:06:00 +0900</pubDate>
+      <link>https://kkueblog.github.io/post/202512200006</link>
+      <guid isPermaLink="true">https://kkueblog.github.io/post/202512200006</guid>
+      <category>홍콩</category>
+      <category>애니</category>
+      <category>일기</category>
+    </item>
   </channel>
 </rss>
